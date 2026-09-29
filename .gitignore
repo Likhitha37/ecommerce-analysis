@@ -13,3 +13,9 @@ Thumbs.db
 # Environment
 .env
 venv/
+
+data/raw/
+
+olist.db
+HR_Attrition_dashboard.pdf
+python interview practice.py
